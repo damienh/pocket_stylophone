@@ -1,0 +1,11 @@
+{
+  "name": "pocket-stylophone",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8123 --bind 127.0.0.1",
+    "test": "node --test --experimental-test-coverage"
+  }
+}
